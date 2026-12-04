@@ -1,0 +1,129 @@
+{
+ "id": "w213",
+ "repo": "onsenmei",
+ "repository": "https://github.com/boku-kai/onsenmei",
+ "title": "温泉銘",
+ "writer": "唐太宗",
+ "script": "行書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/853068",
+   "title": "唐太宗皇帝励書温泉銘",
+   "year": 1910,
+   "source": "https://dl.ndl.go.jp/pid/853068",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/853068/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/853068/images/001.jpg",
+     "thumb": "ndl/853068/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/853068/R0000001",
+     "width": 3727,
+     "height": 3166,
+     "rect": [
+      320,
+      530,
+      3110,
+      2300
+     ]
+    },
+    {
+     "file": "ndl/853068/images/002.jpg",
+     "thumb": "ndl/853068/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/853068/R0000002",
+     "width": 3727,
+     "height": 3166,
+     "rect": [
+      589,
+      604,
+      2594,
+      2232
+     ]
+    },
+    {
+     "file": "ndl/853068/images/003.jpg",
+     "thumb": "ndl/853068/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/853068/R0000003",
+     "width": 3727,
+     "height": 3166,
+     "rect": [
+      347,
+      473,
+      3090,
+      2344
+     ]
+    },
+    {
+     "file": "ndl/853068/images/004.jpg",
+     "thumb": "ndl/853068/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/853068/R0000004",
+     "width": 3727,
+     "height": 3166,
+     "rect": [
+      481,
+      455,
+      2810,
+      2385
+     ]
+    },
+    {
+     "file": "ndl/853068/images/005.jpg",
+     "thumb": "ndl/853068/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/853068/R0000005",
+     "width": 3727,
+     "height": 3166,
+     "rect": [
+      734,
+      626,
+      2330,
+      2083
+     ]
+    },
+    {
+     "file": "ndl/853068/images/006.jpg",
+     "thumb": "ndl/853068/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/853068/R0000006",
+     "width": 3727,
+     "height": 3166,
+     "rect": [
+      2060,
+      287,
+      1325,
+      2609
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 96,
+  "books": [
+   {
+    "book": "温泉銘 (1910 年の複製)",
+    "year": "1910",
+    "source": "https://dl.ndl.go.jp/pid/853068",
+    "holder": "国立国会図書館",
+    "count": 96,
+    "scripts": {
+     "行書": 96
+    }
+   }
+  ]
+ }
+}
